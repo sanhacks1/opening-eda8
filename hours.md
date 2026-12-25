@@ -1,1 +1,1 @@
-Open from 9 to 17.
+Open from 9 to 18.
